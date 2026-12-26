@@ -46,81 +46,81 @@ The global **Database-as-a-Service (DBaaS) and High-Availability Database Replic
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted by GitHub stars descending)*
+*(Sorted by GitHub_Stars descending)*
 
-- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
   Apache-2.0 CNCF graduated distributed NewSQL database combining Raft-replicated TiKV storage regions with TiCDC for low-latency cross-cluster incremental replication.
 
-- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   BSL-1.1 / open-source distributed SQL database replicating 64 MB data ranges via Raft consensus to guarantee serializable consistency and automatic self-healing recovery.
 
-- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   CNCF graduated Apache-2.0 MySQL clustering and replication orchestrator featuring VTOrc automated failover, semi-sync durability enforcement, and VReplication cross-shard/cross-cluster sync.
 
-- **[rqlite (`rqlite/rqlite`)](https://github.com/rqlite/rqlite)** [![GitHub stars](https://img.shields.io/github/stars/rqlite/rqlite?style=social&color=white)](https://github.com/rqlite/rqlite/stargazers)  
+- **[rqlite (`rqlite/rqlite`)](https://github.com/rqlite/rqlite)** [![GitHub_Stars](https://img.shields.io/github/stars/rqlite/rqlite?style=social&color=white)](https://github.com/rqlite/rqlite/stargazers)  
   MIT-licensed lightweight, Raft-replicated distributed SQLite engine delivering fault-tolerant synchronous replication for edge clusters and control-plane state.
 
-- **[libSQL (`tursodatabase/libsql`)](https://github.com/tursodatabase/libsql)** [![GitHub stars](https://img.shields.io/github/stars/tursodatabase/libsql?style=social&color=white)](https://github.com/tursodatabase/libsql/stargazers)  
+- **[libSQL (`tursodatabase/libsql`)](https://github.com/tursodatabase/libsql)** [![GitHub_Stars](https://img.shields.io/github/stars/tursodatabase/libsql?style=social&color=white)](https://github.com/tursodatabase/libsql/stargazers)  
   MIT-licensed open-contribution fork of SQLite featuring embedded replicas, WAL-based replication over HTTP/gRPC, and multi-region edge synchronization.
 
-- **[TiKV (`tikv/tikv`)](https://github.com/tikv/tikv)** [![GitHub stars](https://img.shields.io/github/stars/tikv/tikv?style=social&color=white)](https://github.com/tikv/tikv/stargazers)  
+- **[TiKV (`tikv/tikv`)](https://github.com/tikv/tikv)** [![GitHub_Stars](https://img.shields.io/github/stars/tikv/tikv?style=social&color=white)](https://github.com/tikv/tikv/stargazers)  
   Apache-2.0 CNCF graduated distributed transactional key-value database powered by Multi-Raft groups for strong consistency and automatic region failover.
 
-- **[ScyllaDB (`scylladb/scylladb`)](https://github.com/scylladb/scylladb)** [![GitHub stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
+- **[ScyllaDB (`scylladb/scylladb`)](https://github.com/scylladb/scylladb)** [![GitHub_Stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
   AGPL-3.0 high-performance C++ wide-column NoSQL database supporting multi-datacenter replication, Raft-based topology management, and tunable quorum consistency.
 
-- **[Debezium (`debezium/debezium`)](https://github.com/debezium/debezium)** [![GitHub stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
+- **[Debezium (`debezium/debezium`)](https://github.com/debezium/debezium)** [![GitHub_Stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
   Apache-2.0 distributed Change Data Capture (CDC) platform streaming database transaction logs (Postgres WAL, MySQL binlog, MongoDB oplog) across heterogeneous clusters and regions.
 
-- **[Citus (`citusdata/citus`)](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+- **[Citus (`citusdata/citus`)](https://github.com/citusdata/citus)** [![GitHub_Stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
   AGPL-3.0 PostgreSQL extension transforming Postgres into a distributed database with sharded tables, reference table replication, and high-availability worker failover.
 
-- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub_Stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
   Apache-2.0 distributed PostgreSQL-compatible database utilizing Raft consensus per tablet for automatic synchronous failover and xCluster asynchronous multi-region active-active replication.
 
-- **[Apache Cassandra (`apache/cassandra`)](https://github.com/apache/cassandra)** [![GitHub stars](https://img.shields.io/github/stars/apache/cassandra?style=social&color=white)](https://github.com/apache/cassandra/stargazers)  
+- **[Apache Cassandra (`apache/cassandra`)](https://github.com/apache/cassandra)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/cassandra?style=social&color=white)](https://github.com/apache/cassandra/stargazers)  
   Apache-2.0 masterless, ring-based distributed wide-column database supporting multi-datacenter replication, hinted handoff, read repair, and tunable quorum consistency (`LOCAL_QUORUM` / `EACH_QUORUM`).
 
-- **[CloudNativePG (`cloudnative-pg/cloudnative-pg`)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+- **[CloudNativePG (`cloudnative-pg/cloudnative-pg`)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
   CNCF sandbox Apache-2.0 Kubernetes operator managing native PostgreSQL streaming replication, synchronous quorum standbys, automated self-healing failover, and continuous WAL archiving.
 
-- **[Patroni (`patroni/patroni`)](https://github.com/patroni/patroni)** [![GitHub stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
+- **[Patroni (`patroni/patroni`)](https://github.com/patroni/patroni)** [![GitHub_Stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
   MIT-licensed industry-standard template for PostgreSQL High Availability using Python and distributed consensus stores (etcd, Consul, ZooKeeper, Kubernetes) to automate streaming replication and leader failover.
 
-- **[Apache CouchDB (`apache/couchdb`)](https://github.com/apache/couchdb)** [![GitHub stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
+- **[Apache CouchDB (`apache/couchdb`)](https://github.com/apache/couchdb)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/couchdb?style=social&color=white)](https://github.com/apache/couchdb/stargazers)  
   Apache-2.0 distributed JSON document database built from the ground up for bi-directional multi-master replication, offline-first edge sync, and deterministic conflict resolution.
 
-- **[Orchestrator (`openark/orchestrator`)](https://github.com/openark/orchestrator)** [![GitHub stars](https://img.shields.io/github/stars/openark/orchestrator?style=social&color=white)](https://github.com/openark/orchestrator/stargazers)  
+- **[Orchestrator (`openark/orchestrator`)](https://github.com/openark/orchestrator)** [![GitHub_Stars](https://img.shields.io/github/stars/openark/orchestrator?style=social&color=white)](https://github.com/openark/orchestrator/stargazers)  
   Apache-2.0 MySQL high-availability and replication topology management tool discovering replication trees, refactoring broken topologies, and executing safe automated master failovers.
 
-- **[Zalando Postgres Operator (`zalando/postgres-operator`)](https://github.com/zalando/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
+- **[Zalando Postgres Operator (`zalando/postgres-operator`)](https://github.com/zalando/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
   MIT-licensed Kubernetes operator automating production PostgreSQL HA clusters powered by Patroni, streaming replication, and automated backup/restore.
 
-- **[Crunchy Postgres Operator (`CrunchyData/postgres-operator`)](https://github.com/CrunchyData/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
+- **[Crunchy Postgres Operator (`CrunchyData/postgres-operator`)](https://github.com/CrunchyData/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
   Apache-2.0 enterprise-grade Kubernetes operator for PostgreSQL providing Patroni-backed HA, automated failover, pgBackRest disaster recovery, and multi-cluster replication.
 
-- **[Dqlite (`canonical/dqlite`)](https://github.com/canonical/dqlite)** [![GitHub stars](https://img.shields.io/github/stars/canonical/dqlite?style=social&color=white)](https://github.com/canonical/dqlite/stargazers)  
+- **[Dqlite (`canonical/dqlite`)](https://github.com/canonical/dqlite)** [![GitHub_Stars](https://img.shields.io/github/stars/canonical/dqlite?style=social&color=white)](https://github.com/canonical/dqlite/stargazers)  
   LGPL-3.0 fast, embedded, persistent SQLite database with Raft consensus for fault-tolerant synchronous replication across cluster nodes.
 
-- **[repmgr (`EnterpriseDB/repmgr`)](https://github.com/EnterpriseDB/repmgr)** [![GitHub stars](https://img.shields.io/github/stars/EnterpriseDB/repmgr?style=social&color=white)](https://github.com/EnterpriseDB/repmgr/stargazers)  
+- **[repmgr (`EnterpriseDB/repmgr`)](https://github.com/EnterpriseDB/repmgr)** [![GitHub_Stars](https://img.shields.io/github/stars/EnterpriseDB/repmgr?style=social&color=white)](https://github.com/EnterpriseDB/repmgr/stargazers)  
   GPL-3.0 open-source tool suite for managing replication and failover in a cluster of PostgreSQL servers with `repmgrd` daemon monitoring, switchover commands, and standby cloning.
 
-- **[pg_auto_failover (`hapostgres/pg_auto_failover`)](https://github.com/hapostgres/pg_auto_failover)** [![GitHub stars](https://img.shields.io/github/stars/hapostgres/pg_auto_failover?style=social&color=white)](https://github.com/hapostgres/pg_auto_failover/stargazers)  
+- **[pg_auto_failover (`hapostgres/pg_auto_failover`)](https://github.com/hapostgres/pg_auto_failover)** [![GitHub_Stars](https://img.shields.io/github/stars/hapostgres/pg_auto_failover?style=social&color=white)](https://github.com/hapostgres/pg_auto_failover/stargazers)  
   PostgreSQL-licensed extension and service created by Citus Data automating PostgreSQL streaming replication, synchronous/asynchronous state machines, and monitor-coordinated failover.
 
-- **[pglogical (`2ndQuadrant/pglogical`)](https://github.com/2ndQuadrant/pglogical)** [![GitHub stars](https://img.shields.io/github/stars/2ndQuadrant/pglogical?style=social&color=white)](https://github.com/2ndQuadrant/pglogical/stargazers)  
+- **[pglogical (`2ndQuadrant/pglogical`)](https://github.com/2ndQuadrant/pglogical)** [![GitHub_Stars](https://img.shields.io/github/stars/2ndQuadrant/pglogical?style=social&color=white)](https://github.com/2ndQuadrant/pglogical/stargazers)  
   PostgreSQL-licensed logical streaming replication extension enabling selective table-level replication, cross-version zero-downtime PostgreSQL upgrades, and multi-master topologies.
 
-- **[DRBD (`LINBIT/drbd`)](https://github.com/LINBIT/drbd)** [![GitHub stars](https://img.shields.io/github/stars/LINBIT/drbd?style=social&color=white)](https://github.com/LINBIT/drbd/stargazers)  
+- **[DRBD (`LINBIT/drbd`)](https://github.com/LINBIT/drbd)** [![GitHub_Stars](https://img.shields.io/github/stars/LINBIT/drbd?style=social&color=white)](https://github.com/LINBIT/drbd/stargazers)  
   GPL-2.0 Linux kernel module implementing real-time synchronous block-level replication ("network RAID-1") across server nodes to achieve zero-RPO high availability for any database engine.
 
-- **[Galera Cluster (`codership/galera`)](https://github.com/codership/galera)** [![GitHub stars](https://img.shields.io/github/stars/codership/galera?style=social&color=white)](https://github.com/codership/galera/stargazers)  
+- **[Galera Cluster (`codership/galera`)](https://github.com/codership/galera)** [![GitHub_Stars](https://img.shields.io/github/stars/codership/galera?style=social&color=white)](https://github.com/codership/galera/stargazers)  
   GPL-2.0 true synchronous multi-master replication plugin for MariaDB and MySQL using certification-based replication so any node can read and write with zero slave lag.
 
-- **[Pgpool-II (`pgpool/pgpool2`)](https://github.com/pgpool/pgpool2)** [![GitHub stars](https://img.shields.io/github/stars/pgpool/pgpool2?style=social&color=white)](https://github.com/pgpool/pgpool2/stargazers)  
+- **[Pgpool-II (`pgpool/pgpool2`)](https://github.com/pgpool/pgpool2)** [![GitHub_Stars](https://img.shields.io/github/stars/pgpool/pgpool2?style=social&color=white)](https://github.com/pgpool/pgpool2/stargazers)  
   BSD-style middleware sitting between PostgreSQL servers and clients providing connection pooling, read-query load balancing across streaming replicas, watchdog quorum, and automated failover.
 
-- **[Percona XtraDB Cluster (`percona/percona-xtradb-cluster`)](https://github.com/percona/percona-xtradb-cluster)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-xtradb-cluster?style=social&color=white)](https://github.com/percona/percona-xtradb-cluster/stargazers)  
+- **[Percona XtraDB Cluster (`percona/percona-xtradb-cluster`)](https://github.com/percona/percona-xtradb-cluster)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-xtradb-cluster?style=social&color=white)](https://github.com/percona/percona-xtradb-cluster/stargazers)  
   GPL-2.0 open-source high-availability solution for MySQL integrating Percona Server with Galera synchronous multi-master replication and automated node provisioning.
 
 ## 🤝 How to Contribute
